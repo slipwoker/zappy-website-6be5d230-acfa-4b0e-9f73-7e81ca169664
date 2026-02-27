@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### Home
+https://example.com
+Transform creative burnout into inspiration. Unfold combines a prompt-filled sketchbook with a supportive app community where artists share their work and discover endless ideas.
+
+### Sketchbook + App
+https://example.com/sketchbook-app
+Discover our unique sketchbook paired with a companion app. Each page sparks creativity with prompts, while the elementor unfold widget free feature helps you share and explore art effortlessly.
+
+### Community
+https://example.com/community
+Explore how artists interpret the same prompts in our Pinterest-style community. Share your ins story unfold journey, get inspired, and connect with creators in a judgment-free space.
+
+### Contact
+https://example.com/contact
+Have questions about our sketchbook, app features, or community? Reach out to the unfold team. We&#39;re here to support your artistic path and help you rediscover creative joy.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
